@@ -1,13 +1,13 @@
 {
   "mad": {
-    "total_users": 233,
-    "total_miles": 80522,
-    "miles_today": 24.8
+    "total_users": 254,
+    "total_miles": 84616,
+    "miles_today": 8.3
   },
   "dawgs": {
-    "wins": 4,
-    "losses": 1,
-    "rank": 1,
+    "wins": 7,
+    "losses": 4,
+    "rank": 5,
     "session": "Fall 2026"
   }
 }
